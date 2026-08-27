@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Resource Allocation & Numerical Linear Algebra Laboratory",
+  "description": "A computational research application combining hospital resource allocation optimization with numerical linear algebra solver analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
